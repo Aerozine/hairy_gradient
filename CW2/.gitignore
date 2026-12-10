@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated data (~23 GB of TOPOL runs, NX model variants, logs): rebuilt by launch_topol.py.
+# Only the summary table is kept.
+data/*
+!data/results/
+data/results/*
+!data/results/summary.csv
+
+# NX / editor leftovers
+*.bak
+*.tmp
+*.lck
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

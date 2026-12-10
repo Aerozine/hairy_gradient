@@ -1,0 +1,6 @@
+# NX part / FEM / simulation files: binary, never diff or convert line endings
+*.prt binary
+*.fem binary
+*.sim binary
+*.png binary
+*.pdf binary
